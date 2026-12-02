@@ -2,7 +2,7 @@
 
 A text-based detective mystery game written in Python. Investigate five rooms, collect clues, interview suspects, and make an accusation by satisfying one suspect's evidence condition.
 
-> The complete executable source is stored in [`Main_Source_Code_V1`](Main_Source_Code_V1). It is a Python file even though it has no `.py` extension.
+> [![Live Website](https://img.shields.io/badge/Live%20Website-Visit-blue?style=for-the-badge)](https://shivangichaudhary-cse.github.io/Golden-Arcs/)
 
 ## Features
 
