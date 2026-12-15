@@ -66,45 +66,38 @@ A look inside the world of **Golden Arcs**, featuring its environments, characte
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      **Picture 1 — The Manor at Night**
-
-      <img src="./assets/atnight.png" alt="The manor at night" width="100%">
+      <strong>Picture 1 — The Manor at Night</strong><br>
+      <img src="./assest/atnight.png" alt="The manor at night" width="100%">
     </td>
     <td width="50%" align="center" valign="top">
-      **Picture 2 — Exploring the Manor**
-
-      <img src="./assets/room.png" alt="Manor room exploration" width="100%">
+      <strong>Picture 2 — Exploring the Manor</strong><br>
+      <img src="./assest/room.png" alt="Manor room exploration" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      **Picture 3 — Close-up Investigation**
-
-      <img src="./assets/closeup.png" alt="Close-up investigation scene" width="100%">
+      <strong>Picture 3 — Close-up Investigation</strong><br>
+      <img src="./assest/closeup.png" alt="Close-up investigation scene" width="100%">
     </td>
     <td width="50%" align="center" valign="top">
-      **Picture 4 — Meet the Suspects**
-
-      <img src="./assets/suspectintrog.png" alt="Suspect introduction" width="100%">
+      <strong>Picture 4 — Meet the Suspects</strong><br>
+      <img src="./assest/suspectintrog.png" alt="Suspect introduction" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      **Picture 5 — Character Cutscene**
-
-      <img src="./assets/suspectintrogcutscene.png" alt="Suspect introduction cutscene" width="100%">
+      <strong>Picture 5 — Character Cutscene</strong><br>
+      <img src="./assest/suspectintrogcutscene.png" alt="Suspect introduction cutscene" width="100%">
     </td>
     <td width="50%" align="center" valign="top">
-      **Picture 6 — Hiding Animation**
-
-      <img src="./assets/hiding%20animation.png" alt="Hiding animation" width="100%">
+      <strong>Picture 6 — Hiding Animation</strong><br>
+      <img src="./assest/hiding%20animation.png" alt="Hiding animation" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      **Picture 7 — Catching a Suspect**
-
-      <img src="./assets/catchingsuspect.png" alt="Catching a suspect moving evidence" width="100%">
+      <strong>Picture 7 — Catching a Suspect</strong><br>
+      <img src="./assest/catchingsuspect.png" alt="Catching a suspect moving evidence" width="100%">
     </td>
     <td width="50%"></td>
   </tr>
