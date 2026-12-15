@@ -59,27 +59,56 @@ The entire game runs from a single `index.html` file, without requiring a game e
 
 ---
 
-## 🖼️ Screenshots
+## 🖼️ Screenshots & Gameplay
 
-The following screenshots demonstrate the game's interface and investigation mechanics.
+A look inside the world of **Golden Arcs**, featuring its environments, characters, and interactive investigation mechanics.
 
-<p align="center">
-  <img src="./demo/assets/img/home.png" alt="Golden Arcs opening screen" width="85%">
-  <br>
-  <em>The opening screen and case introduction.</em>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      **Picture 1 — The Manor at Night**
 
-<p align="center">
-  <img src="./demo/assets/img/gameplay.png" alt="Golden Arcs manor exploration" width="85%">
-  <br>
-  <em>Explore the manor and investigate suspicious objects.</em>
-</p>
+      <img src="./assets/atnight.png" alt="The manor at night" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      **Picture 2 — Exploring the Manor**
 
-<p align="center">
-  <img src="./demo/assets/img/notebook.png" alt="Golden Arcs detective notebook" width="85%">
-  <br>
-  <em>Review evidence, leads, and suspect information.</em>
-</p>
+      <img src="./assets/room.png" alt="Manor room exploration" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      **Picture 3 — Close-up Investigation**
+
+      <img src="./assets/closeup.png" alt="Close-up investigation scene" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      **Picture 4 — Meet the Suspects**
+
+      <img src="./assets/suspectintrog.png" alt="Suspect introduction" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      **Picture 5 — Character Cutscene**
+
+      <img src="./assets/suspectintrogcutscene.png" alt="Suspect introduction cutscene" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      **Picture 6 — Hiding Animation**
+
+      <img src="./assets/hiding%20animation.png" alt="Hiding animation" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      **Picture 7 — Catching a Suspect**
+
+      <img src="./assets/catchingsuspect.png" alt="Catching a suspect moving evidence" width="100%">
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 ---
 
