@@ -1,9 +1,6 @@
 
 <div align="center">
 
-### 🕯️ GOLDEN ARCS
-**Search the rooms. Follow the staff. Catch the liar.**
-
 *A short, atmospheric investigation game set inside an old house on a frozen winter night.*
 </div>
 
