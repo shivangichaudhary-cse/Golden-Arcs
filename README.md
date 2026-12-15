@@ -1,6 +1,8 @@
 
 <div align="center">
-
+<p align="center">
+  <img src="./assest/Banner.png" alt="Golden Arcs banner" width="100%">
+</p>
 *A short, atmospheric investigation game set inside an old house on a frozen winter night.*
 </div>
 
